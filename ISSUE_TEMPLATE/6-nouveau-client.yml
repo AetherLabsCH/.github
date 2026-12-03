@@ -38,4 +38,5 @@ body:
         - label: docs/brief.md rempli après l'entretien de lancement
         - label: Accès du client rangés dans le gestionnaire de mots de passe
         - label: Hébergement créé chez Infomaniak
+        - label: Secret PROJECT_TOKEN ajouté au dépôt
         - label: Secrets de déploiement ajoutés au dépôt
