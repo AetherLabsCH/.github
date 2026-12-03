@@ -1,6 +1,6 @@
 name: Contenu
 description: Ajouter ou modifier un texte, une image ou un document.
-labels: ["contenu"]
+labels: ["content"]
 body:
   - type: input
     id: page
