@@ -1,0 +1,51 @@
+name: Mise en ligne
+description: Checklist avant de publier un site ou une nouvelle version majeure.
+title: "Mise en ligne : "
+labels: ["infra"]
+body:
+  - type: input
+    id: domaine
+    attributes:
+      label: Domaine
+      placeholder: exemple.ch
+    validations:
+      required: true
+  - type: input
+    id: date
+    attributes:
+      label: Date prévue
+  - type: checkboxes
+    id: domaine-hebergement
+    attributes:
+      label: Domaine et hébergement
+      options:
+        - label: DNS configurés, `www` redirigé vers le domaine principal ou l'inverse
+        - label: HTTPS actif, redirection de HTTP vers HTTPS
+        - label: Redirections des anciennes URL en place, si le site remplace un ancien site
+        - label: Déploiement automatique testé
+  - type: checkboxes
+    id: qualite
+    attributes:
+      label: Qualité
+      options:
+        - label: Titre et description de chaque page, balises Open Graph
+        - label: sitemap.xml et robots.txt
+        - label: Lighthouse mobile au-dessus de 90
+        - label: Navigation au clavier et contrastes vérifiés
+        - label: Testé sur Chrome, Firefox, Safari et sur mobile
+  - type: checkboxes
+    id: legal
+    attributes:
+      label: Légal et fonctionnel
+      options:
+        - label: Mentions légales et politique de confidentialité en ligne
+        - label: Formulaires testés de bout en bout, e-mails bien reçus
+        - label: Page 404
+  - type: checkboxes
+    id: validation
+    attributes:
+      label: Validation
+      options:
+        - label: Sauvegarde ou version de retour identifiée
+        - label: Validation écrite du client
+        - label: docs/hebergement.md à jour

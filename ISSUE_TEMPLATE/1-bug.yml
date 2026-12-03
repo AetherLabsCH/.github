@@ -1,0 +1,44 @@
+name: Bug
+description: Quelque chose ne fonctionne pas comme prévu.
+labels: ["bug"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page ou URL concernée
+      placeholder: https://exemple.ch/contact
+    validations:
+      required: true
+  - type: textarea
+    id: constat
+    attributes:
+      label: Ce qui se passe
+      description: Les étapes pour reproduire le problème, si elles sont connues.
+    validations:
+      required: true
+  - type: textarea
+    id: attendu
+    attributes:
+      label: Ce qui était attendu
+    validations:
+      required: true
+  - type: input
+    id: environnement
+    attributes:
+      label: Navigateur et appareil
+      placeholder: Safari, iPhone 15
+  - type: textarea
+    id: captures
+    attributes:
+      label: Captures d'écran
+      description: Glisser les images ici.
+  - type: dropdown
+    id: gravite
+    attributes:
+      label: Gravité
+      options:
+        - Bloquant, le site ou une fonction essentielle est hors service
+        - Gênant, contournable
+        - Mineur, cosmétique
+    validations:
+      required: true

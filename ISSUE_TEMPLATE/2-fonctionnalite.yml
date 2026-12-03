@@ -1,0 +1,31 @@
+name: Fonctionnalité
+description: Un nouveau comportement, une nouvelle page ou une évolution.
+labels: ["fonctionnalité"]
+body:
+  - type: textarea
+    id: besoin
+    attributes:
+      label: Besoin
+      description: Le problème à résoudre et pour qui.
+    validations:
+      required: true
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Ce qui doit être construit.
+    validations:
+      required: true
+  - type: textarea
+    id: criteres
+    attributes:
+      label: Critères pour considérer la tâche terminée
+      value: |
+        - [ ]
+    validations:
+      required: true
+  - type: textarea
+    id: references
+    attributes:
+      label: Maquette ou références
+      description: Lien vers la maquette, captures, exemples.

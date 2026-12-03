@@ -1,0 +1,27 @@
+name: Contenu
+description: Ajouter ou modifier un texte, une image ou un document.
+labels: ["contenu"]
+body:
+  - type: input
+    id: page
+    attributes:
+      label: Page concernée
+    validations:
+      required: true
+  - type: textarea
+    id: actuel
+    attributes:
+      label: Contenu actuel
+      description: Le texte à remplacer ou l'image concernée.
+  - type: textarea
+    id: nouveau
+    attributes:
+      label: Nouveau contenu
+      description: Le texte définitif, ou les fichiers joints.
+    validations:
+      required: true
+  - type: input
+    id: publication
+    attributes:
+      label: Date de publication souhaitée
+      placeholder: Dès que possible, ou une date
