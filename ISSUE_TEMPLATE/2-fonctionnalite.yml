@@ -1,6 +1,6 @@
 name: Fonctionnalité
 description: Un nouveau comportement, une nouvelle page ou une évolution.
-labels: ["fonctionnalité"]
+labels: ["feature"]
 body:
   - type: textarea
     id: besoin
